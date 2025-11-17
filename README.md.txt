@@ -1,0 +1,1 @@
+!wget -0 FuelConsumption.csv https://cf-course4s-data.s3.us.cloude.object-storage.appmain.cloud/IBMDevloperSkillsNetwork-ML0101EN-SkillsNetwork/labs/Module%202/data/FuelConsumptionCo2.csv
